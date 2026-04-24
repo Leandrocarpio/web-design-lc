@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Páginas Web en Mendoza — Leandro Carpio · Diseño Web LC</title>
+  <meta name="description" content="Creación de páginas web profesionales en Mendoza. Landing pages que generan confianza, captan clientes y trabajan 24/7. Salud, bienestar y servicios. Entrega en 10 días.">
+  <meta name="keywords" content="páginas web mendoza, hacer una web mendoza, diseño web mendoza, landing page mendoza, web profesional argentina, páginas web para negocios mendoza">
+  <meta name="author" content="Leandro Carpio">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://leandrocarpio.github.io/web-design-lc/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Diseño Web LC">
+  <meta property="og:url" content="https://leandrocarpio.github.io/web-design-lc/">
+  <meta property="og:title" content="Páginas Web en Mendoza — Leandro Carpio · Diseño Web LC">
+  <meta property="og:description" content="Creación de páginas web profesionales en Mendoza. Landing pages que generan confianza y captan clientes. Entrega en 10 días.">
+  <meta property="og:image" content="https://leandrocarpio.github.io/web-design-lc/assets/img/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Páginas Web en Mendoza — Leandro Carpio">
+  <meta name="twitter:description" content="Creación de páginas web profesionales en Mendoza. Entrega en 10 días.">
+  <meta name="twitter:image" content="https://leandrocarpio.github.io/web-design-lc/assets/img/og-preview.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Leandro Carpio",
+        "jobTitle": "Diseñador Web y Desarrollador Frontend",
+        "url": "https://leandrocarpio.github.io/web-design-lc/",
+        "sameAs": [
+          "https://github.com/leandrocarpio",
+          "https://www.linkedin.com/in/leandrocarpio"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Mendoza",
+          "addressRegion": "Mendoza",
+          "addressCountry": "AR"
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "Creación de Páginas Web en Mendoza",
+        "description": "Diseño y desarrollo de páginas web y landing pages profesionales para negocios en Mendoza y toda Argentina.",
+        "provider": { "@type": "Person", "name": "Leandro Carpio" },
+        "areaServed": { "@type": "Country", "name": "Argentina" },
+        "serviceType": "Diseño Web",
+        "url": "https://leandrocarpio.github.io/web-design-lc/"
+      }
+    ]
+  }
+  </script>
+  <!-- ── Preconnect Google Fonts ────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
+<nav class="navbar">
+  <div class="container navbar__inner">
+    <a href="index.html" class="navbar__logo">Diseño Web <span>LC</span></a>
+
+    <ul class="navbar__links">
+      <li><a href="#problemas">¿Para quién?</a></li>
+      <li><a href="#beneficios">Beneficios</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#oferta">Planes</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="contact.html">Contacto</a></li>
+    </ul>
+
+    <a href="https://wa.me/5492616123777?text=Hola%20Leandro%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20consultar." target="_blank" rel="noopener" class="btn btn--gold btn--sm navbar__cta">
+      <i class="bi bi-whatsapp"></i> Hablemos
+    </a>
+
+    <button class="hamburger" aria-label="Menú" aria-expanded="false">
+      <span class="hamburger__l"></span>
+      <span class="hamburger__l"></span>
+      <span class="hamburger__l"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════
+     MOBILE MENU
+══════════════════════════════════════ -->
+<div class="mobile-menu" role="dialog" aria-label="Menú">
+
+  <!-- Header del menú -->
+  <div class="mobile-menu__header">
+    <a href="index.html" class="navbar__logo" style="color:var(--carbon);">Diseño Web <span>LC</span></a>
+    <button class="hamburger is-active" aria-label="Cerrar menú" id="menuClose">
+      <span class="hamburger__l"></span>
+      <span class="hamburger__l"></span>
+      <span class="hamburger__l"></span>
+    </button>
+  </div>
+
+  <!-- Links -->
+  <nav class="mobile-menu__nav">
+    <a href="#problemas"  class="mobile-menu__link"><span>¿Para quién?</span> <i class="bi bi-arrow-up-right"></i></a>
+    <a href="#beneficios" class="mobile-menu__link"><span>Beneficios</span>    <i class="bi bi-arrow-up-right"></i></a>
+    <a href="#sobre-mi"   class="mobile-menu__link"><span>Sobre mí</span>     <i class="bi bi-arrow-up-right"></i></a>
+    <a href="#portfolio"  class="mobile-menu__link"><span>Portfolio</span>     <i class="bi bi-arrow-up-right"></i></a>
+    <a href="#oferta"     class="mobile-menu__link"><span>Planes</span>        <i class="bi bi-arrow-up-right"></i></a>
+    <a href="#faq"        class="mobile-menu__link"><span>FAQ</span>           <i class="bi bi-arrow-up-right"></i></a>
+    <a href="contact.html" class="mobile-menu__link"><span>Contacto</span>    <i class="bi bi-arrow-up-right"></i></a>
+  </nav>
+
+  <!-- CTAs -->
+  <div class="mobile-menu__actions">
+    <a href="https://wa.me/5492616123777?text=Hola%20Leandro%2C%20quiero%20consultar%20sobre%20mi%20sitio%20web." target="_blank" rel="noopener" class="btn btn--gold btn--lg">
+      <i class="bi bi-whatsapp"></i> Escribime por WhatsApp
+    </a>
+    <a href="contact.html" class="btn btn--ghost-dark btn--lg">
+      <i class="bi bi-envelope"></i> Enviar un mensaje
+    </a>
+  </div>
+
+  <!-- Footer del menú -->
+  <div class="mobile-menu__foot">
+    <a href="https://github.com/leandrocarpio" target="_blank" rel="noopener" class="mobile-menu__social">
+      <i class="bi bi-github"></i> GitHub
+    </a>
+    <a href="https://www.linkedin.com/in/leandrocarpio" target="_blank" rel="noopener" class="mobile-menu__social">
+      <i class="bi bi-linkedin"></i> LinkedIn
+    </a>
+    <span class="mobile-menu__loc"><i class="bi bi-geo-alt"></i> Mendoza, AR</span>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero__glow"></div>
+  <div class="hero__glow-2"></div>
+
+  <div class="container hero__inner">
+
+    <!-- Texto -->
+    <div class="hero__content">
+      <div class="hero__eyebrow">Diseño Web · Mendoza, Argentina</div>
+
+      <h1 class="h1 h1--light" style="margin-bottom:20px;">
+        Diseño web <em>premium</em> para negocios que quieren crecer en serio
+      </h1>
+
+      <p class="lead lead--light" style="margin-bottom: 36px;">
+        Creo landing pages que transmiten confianza, captan clientes y trabajan 24/7 por tu negocio. Especializado en salud, bienestar y servicios profesionales.
+      </p>
+
+      <div class="hero__btns">
+        <a href="https://wa.me/5492616123777?text=Hola%20Leandro%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20consultar%20por%20mi%20sitio%20web." target="_blank" rel="noopener" class="btn btn--gold btn--lg">
+          <i class="bi bi-whatsapp"></i> Consultá sin compromiso
+        </a>
+        <a href="#portfolio" class="btn btn--ghost-light btn--lg">
+          Ver trabajos <i class="bi bi-arrow-down"></i>
+        </a>
+      </div>
+
+      <div class="hero__trust">
+        <div class="trust-bar">
+          <div class="trust-pill"><i class="bi bi-lightning-charge-fill"></i> Rápido</div>
+          <div class="trust-pill"><i class="bi bi-gem"></i> Profesional</div>
+          <div class="trust-pill"><i class="bi bi-sliders"></i> A medida</div>
+          <div class="trust-pill"><i class="bi bi-headset"></i> Con soporte</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Collage — 3 imágenes premium -->
+    <div class="hero__collage" aria-hidden="true">
+
+      <!-- Card 1 -->
+      <div class="collage-card">
+        <img
+          src="assets/img/hero-lumis.webp"
+          alt="Diseño web premium — Landing page Lumis Clínica Estética"
+          class="collage-img"
+          loading="eager"
+          width="800"
+          height="450"
+        >
+        <div class="collage-label">
+          <span class="collage-label__name">Diseño a medida</span>
+          <span class="collage-label__niche">Landing premium</span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="collage-card">
+        <img
+          src="assets/img/hero-mendoza-wine.webp"
+          alt="Resultados reales para negocios — Landing page Mendoza Wine"
+          class="collage-img"
+          loading="eager"
+          width="800"
+          height="450"
+        >
+        <div class="collage-label">
+          <span class="collage-label__name">Más clientes, más ingresos</span>
+          <span class="collage-label__niche">Resultado real</span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="collage-card">
+        <img
+          src="assets/img/hero-libera-tu-luz-interior.webp"
+          alt="Experiencia visual premium — Landing page Libera tu Luz Interior"
+          class="collage-img"
+          loading="eager"
+          width="800"
+          height="450"
+        >
+        <div class="collage-label">
+          <span class="collage-label__name">Primera impresión que convierte</span>
+          <span class="collage-label__niche">Diseño que vende</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     PROBLEMAS
+══════════════════════════════════════ -->
+<section id="problemas" class="s-problems">
+  <div class="container">
+    <div class="reveal">
+      <span class="s-label">¿Te suena familiar?</span>
+      <h2 class="h2">Tu negocio merece una presencia <em>a la altura</em></h2>
+      <p class="lead">Estos son los problemas que resuelvo para emprendedores y profesionales que quieren más clientes.</p>
+    </div>
+    <div class="s-problems__grid reveal-group">
+      <div class="prob-card">
+        <div class="prob-card__ico"><i class="bi bi-eye-slash"></i></div>
+        <h3 class="prob-card__title">Nadie te encuentra online</h3>
+        <p class="prob-card__desc">Tenés un gran servicio pero tus clientes potenciales no te ven cuando buscan en Google.</p>
+      </div>
+      <div class="prob-card">
+        <div class="prob-card__ico"><i class="bi bi-graph-down-arrow"></i></div>
+        <h3 class="prob-card__title">Las redes no alcanzan</h3>
+        <p class="prob-card__desc">Instagram y Facebook generan atención, pero sin una página propia no tenés donde convertir esa atención en clientes.</p>
+      </div>
+      <div class="prob-card">
+        <div class="prob-card__ico"><i class="bi bi-shield-x"></i></div>
+        <h3 class="prob-card__title">Tu imagen no genera confianza</h3>
+        <p class="prob-card__desc">Los clientes deciden en segundos. Sin diseño profesional, perdés ventas antes de que lean una sola palabra.</p>
+      </div>
+      <div class="prob-card">
+        <div class="prob-card__ico"><i class="bi bi-clock-history"></i></div>
+        <h3 class="prob-card__title">No tenés tiempo de hacerlo</h3>
+        <p class="prob-card__desc">Tu tiempo vale. Construir un sitio desde cero toma meses si no sabés lo que hacés.</p>
+      </div>
+      <div class="prob-card">
+        <div class="prob-card__ico"><i class="bi bi-cash-coin"></i></div>
+        <h3 class="prob-card__title">Las agencias cobran demasiado</h3>
+        <p class="prob-card__desc">Los estudios de diseño cobran 3 o 5 veces más. Podés tener la misma calidad a un precio justo.</p>
+      </div>
+      <div class="prob-card">
+        <div class="prob-card__ico"><i class="bi bi-phone-vibrate"></i></div>
+        <h3 class="prob-card__title">Tu sitio no funciona en el celular</h3>
+        <p class="prob-card__desc">El 70% de tus clientes te buscan desde el celular. Si tu página no se ve bien ahí, los perdés.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     BENEFICIOS
+══════════════════════════════════════ -->
+<section id="beneficios" class="s-benefits">
+  <div class="container">
+    <div class="s-benefits__inner">
+
+      <!-- Visual -->
+      <div class="s-benefits__visual reveal">
+        <img
+          src="assets/img/servicios.webp"
+          alt="Emprendedor atendiendo más clientes gracias a su página web"
+          class="s-benefits__img"
+          loading="lazy"
+          width="900"
+          height="500"
+        >
+        <div class="s-benefits__badge">
+          <div class="s-benefits__badge-ico"><i class="bi bi-lightning-charge-fill"></i></div>
+          <div>
+            <span class="s-benefits__badge-title">Entrega en 10 días</span>
+            <span class="s-benefits__badge-sub">Sin esperas, sin vueltas</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Texto -->
+      <div class="reveal d1">
+        <span class="s-label">Lo que obtenés</span>
+        <h2 class="h2">Una página que <em>trabaja</em> por tu negocio mientras dormís</h2>
+        <p class="lead">No es solo un sitio bonito. Es una herramienta diseñada para convertir visitantes en clientes reales.</p>
+
+        <div class="feat-list">
+          <div class="feat-item">
+            <div class="feat-item__ico"><i class="bi bi-whatsapp"></i></div>
+            <div>
+              <span class="feat-item__title">Consultas directas por WhatsApp</span>
+              <span class="feat-item__desc">Cada CTA lleva al cliente directo a una conversación con vos. Sin formularios, sin fricción.</span>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-item__ico"><i class="bi bi-phone"></i></div>
+            <div>
+              <span class="feat-item__title">Perfecta en celular y computadora</span>
+              <span class="feat-item__desc">Diseñada primero para mobile, donde ocurren el 70% de las búsquedas de tus clientes.</span>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-item__ico"><i class="bi bi-search"></i></div>
+            <div>
+              <span class="feat-item__title">Optimizada para Google</span>
+              <span class="feat-item__desc">Estructura SEO técnica para que te encuentren antes que a la competencia en búsquedas locales.</span>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-item__ico"><i class="bi bi-gem"></i></div>
+            <div>
+              <span class="feat-item__title">Diseño que transmite nivel</span>
+              <span class="feat-item__desc">El diseño convence antes de que lean una sola palabra. Primera impresión que no se olvida.</span>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-item__ico"><i class="bi bi-headset"></i></div>
+            <div>
+              <span class="feat-item__title">30 días de soporte incluido</span>
+              <span class="feat-item__desc">Ajustes y cambios sin costo extra durante el primer mes después del lanzamiento.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="s-benefits__timeline reveal">
+      <h3 class="s-benefits__tl-title">Así trabajamos <em>juntos</em></h3>
+      <div class="timeline reveal-group">
+        <div class="t-step">
+          <div class="t-step__marker"><i class="bi bi-chat-dots"></i></div>
+          <h4 class="t-step__title">Conexión</h4>
+          <p class="t-step__desc">Entiendo tu negocio, tu cliente ideal y tus objetivos.</p>
+        </div>
+        <div class="t-step">
+          <div class="t-step__marker"><i class="bi bi-pencil-square"></i></div>
+          <h4 class="t-step__title">Estrategia</h4>
+          <p class="t-step__desc">Arquitectura y copy orientados a conversión.</p>
+        </div>
+        <div class="t-step">
+          <div class="t-step__marker"><i class="bi bi-code-slash"></i></div>
+          <h4 class="t-step__title">Desarrollo</h4>
+          <p class="t-step__desc">Código limpio, rápido y modular. Entrega en 10 días.</p>
+        </div>
+        <div class="t-step">
+          <div class="t-step__marker"><i class="bi bi-rocket-takeoff"></i></div>
+          <h4 class="t-step__title">Lanzamiento</h4>
+          <p class="t-step__desc">Tu página online con dominio y hosting configurados.</p>
+        </div>
+        <div class="t-step">
+          <div class="t-step__marker"><i class="bi bi-hand-thumbs-up"></i></div>
+          <h4 class="t-step__title">Soporte</h4>
+          <p class="t-step__desc">30 días de acompañamiento para ajustes y mejoras.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TESTIMONIO / CASO DE ESTUDIO
+══════════════════════════════════════ -->
+<section class="s-testimonial">
+  <div class="container">
+    <div class="s-testimonial__inner">
+
+      <!-- Quote -->
+      <div class="reveal">
+        <span class="s-label s-label--light">Resultado real</span>
+        <blockquote class="s-testimonial__quote">
+          "Antes dependía 100% del boca a boca. Desde que lancé mi página recibo
+          <em>consultas nuevas cada semana</em>."
+        </blockquote>
+        <div class="s-testimonial__author">
+          <div class="s-testimonial__avatar">
+            <img
+              src="https://images.unsplash.com/photo-1630939687530-241d630735df?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Valeria M."
+              loading="lazy"
+            >
+          </div>
+          <div>
+            <span class="s-testimonial__name">Valeria M.</span>
+            <span class="s-testimonial__role">Nutricionista · Mendoza</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resultado en números -->
+      <div class="s-testimonial__results reveal d1">
+        <div class="result-card">
+          <div class="result-card__ico"><i class="bi bi-whatsapp"></i></div>
+          <div>
+            <div class="result-card__num">+10</div>
+            <div class="result-card__label">Consultas nuevas por semana</div>
+          </div>
+        </div>
+        <div class="result-card">
+          <div class="result-card__ico"><i class="bi bi-graph-up-arrow"></i></div>
+          <div>
+            <div class="result-card__num">3×</div>
+            <div class="result-card__label">Mayor visibilidad frente a la competencia</div>
+          </div>
+        </div>
+        <div class="result-card">
+          <div class="result-card__ico"><i class="bi bi-clock"></i></div>
+          <div>
+            <div class="result-card__num">10 días</div>
+            <div class="result-card__label">De la idea al lanzamiento, sin complicaciones</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     SOBRE MÍ
+══════════════════════════════════════ -->
+<section id="sobre-mi" class="s-about">
+  <div class="container">
+    <div class="s-about__inner">
+
+      <!-- Foto -->
+      <div class="s-about__visual reveal">
+        <div class="s-about__img-wrap">
+          <img
+            src="assets/img/leandro.webp"
+            alt="Leandro Carpio — Diseñador Web en Mendoza"
+            class="s-about__img"
+            loading="lazy"
+            width="600"
+            height="700"
+          >
+        </div>
+        <div class="s-about__tag">
+          <i class="bi bi-geo-alt-fill"></i> Mendoza, Argentina
+        </div>
+      </div>
+
+      <!-- Texto -->
+      <div class="s-about__content reveal d1">
+        <span class="s-label">Quién soy</span>
+        <h2 class="h2">Hola, soy Leandro. <em>Diseño páginas</em> que generan resultados reales</h2>
+        <p class="s-about__text">
+          Soy desarrollador frontend especializado en landing pages para negocios de salud, bienestar y servicios profesionales en Mendoza y toda América Latina.
+        </p>
+        <p class="s-about__text">
+          Empecé este camino porque vi de cerca cómo buenos negocios perdían clientes por no tener una presencia digital a la altura de lo que ofrecían. Hoy me dedico a resolver exactamente eso: convertir lo que hacés en una página que trabaja por vos.
+        </p>
+        <p class="s-about__text">
+          Trabajo de forma directa, sin intermediarios. Vos hablás conmigo en todo momento — desde la primera consulta hasta el lanzamiento.
+        </p>
+
+        <div class="s-about__values">
+          <div class="s-about__value">
+            <i class="bi bi-patch-check-fill"></i>
+            <span>Código limpio y tuyo</span>
+          </div>
+          <div class="s-about__value">
+            <i class="bi bi-chat-heart-fill"></i>
+            <span>Trato directo y sin rodeos</span>
+          </div>
+          <div class="s-about__value">
+            <i class="bi bi-clock-fill"></i>
+            <span>Entrega en 10 días</span>
+          </div>
+          <div class="s-about__value">
+            <i class="bi bi-shield-fill-check"></i>
+            <span>30 días de soporte incluido</span>
+          </div>
+        </div>
+
+        <a href="https://wa.me/5492616123777?text=Hola%20Leandro%2C%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20tu%20trabajo." target="_blank" rel="noopener" class="btn btn--carbon" style="margin-top:28px;">
+          <i class="bi bi-whatsapp"></i> Hablemos de tu proyecto
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     PORTFOLIO
+══════════════════════════════════════ -->
+<section id="portfolio" class="s-portfolio">
+  <div class="container">
+    <div class="s-portfolio__head reveal">
+      <div>
+        <span class="s-label s-label--light">Portfolio</span>
+        <h2 class="h2 h2--light">Proyectos que <em>hablan</em> por sí solos</h2>
+      </div>
+      <a href="https://github.com/leandrocarpio" target="_blank" rel="noopener" class="btn btn--ghost-light btn--sm">
+        <i class="bi bi-github"></i> Ver en GitHub
+      </a>
+    </div>
+
+    <div class="s-portfolio__grid reveal-group">
+
+      <!-- Lumis -->
+      <div class="mockup-card">
+        <div class="mockup-card__bar">
+          <div class="mockup-card__dots">
+            <span class="mockup-card__dot"></span>
+            <span class="mockup-card__dot"></span>
+            <span class="mockup-card__dot"></span>
+          </div>
+          <span class="mockup-card__url">leandrocarpio.github.io/lumis-clinica-estetica</span>
+        </div>
+        <div class="mockup-card__screen">
+          <div class="mockup-card__placeholder">
+            <i class="bi bi-image"></i>
+            <img src="assets/img/lumis.webp" alt="Lumis Clínica Estética">
+          </div>
+          <div class="mockup-card__overlay">
+            <a href="https://leandrocarpio.github.io/lumis-clinica-estetica/" target="_blank" rel="noopener" class="btn btn--gold btn--sm">
+              <i class="bi bi-box-arrow-up-right"></i> Ver demo
+            </a>
+          </div>
+        </div>
+        <div class="mockup-card__body">
+          <div class="mockup-card__niche">Salud · Medicina estética</div>
+          <h3 class="mockup-card__name">Lumis Clínica Estética</h3>
+          <p class="mockup-card__desc">Landing premium para clínica de medicina estética en Mendoza. Diseño que transmite confianza médica y convierte visitas en consultas.</p>
+          <div class="mockup-card__footer">
+            <div class="mockup-card__pills">
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">JavaScript</span>
+            </div>
+            <a href="https://leandrocarpio.github.io/lumis-clinica-estetica/" target="_blank" rel="noopener" class="mockup-card__link">
+              Ver live <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Libera tu Luz -->
+      <div class="mockup-card">
+        <div class="mockup-card__bar">
+          <div class="mockup-card__dots">
+            <span class="mockup-card__dot"></span>
+            <span class="mockup-card__dot"></span>
+            <span class="mockup-card__dot"></span>
+          </div>
+          <span class="mockup-card__url">leandrocarpio.github.io/Libera-tu-luz-interior-web</span>
+        </div>
+        <div class="mockup-card__screen">
+          <div class="mockup-card__placeholder">
+            <i class="bi bi-image"></i>
+            <img src="assets/img/libera-tu-luz-interior.webp" alt="Libera tu Luz Interior">
+          </div>
+          <div class="mockup-card__overlay">
+            <a href="https://leandrocarpio.github.io/Libera-tu-luz-interior-web/" target="_blank" rel="noopener" class="btn btn--gold btn--sm">
+              <i class="bi bi-box-arrow-up-right"></i> Ver demo
+            </a>
+          </div>
+        </div>
+        <div class="mockup-card__body">
+          <div class="mockup-card__niche">Bienestar · Desarrollo personal</div>
+          <h3 class="mockup-card__name">Libera tu Luz Interior</h3>
+          <p class="mockup-card__desc">Landing para marca de desarrollo personal. Diseño sereno, tipografía cuidada y navegación intuitiva que acompaña la propuesta de valor.</p>
+          <div class="mockup-card__footer">
+            <div class="mockup-card__pills">
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">JavaScript</span>
+            </div>
+            <a href="https://leandrocarpio.github.io/Libera-tu-luz-interior-web/" target="_blank" rel="noopener" class="mockup-card__link">
+              Ver live <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- El Caverna Gym -->
+      <div class="mockup-card">
+        <div class="mockup-card__bar">
+          <div class="mockup-card__dots">
+            <span class="mockup-card__dot"></span>
+            <span class="mockup-card__dot"></span>
+            <span class="mockup-card__dot"></span>
+          </div>
+          <span class="mockup-card__url">leandrocarpio.github.io/el-caverna-gym-landing</span>
+        </div>
+        <div class="mockup-card__screen">
+          <div class="mockup-card__placeholder">
+            <i class="bi bi-image"></i>
+            <img src="assets/img/gym.webp" alt="El Caverna Gym">
+          </div>
+          <div class="mockup-card__overlay">
+            <a href="https://leandrocarpio.github.io/el-caverna-gym-landing/" target="_blank" rel="noopener" class="btn btn--gold btn--sm">
+              <i class="bi bi-box-arrow-up-right"></i> Ver demo
+            </a>
+          </div>
+        </div>
+        <div class="mockup-card__body">
+          <div class="mockup-card__niche">Fitness · Salud</div>
+          <h3 class="mockup-card__name">El Caverna Gym</h3>
+          <p class="mockup-card__desc">Landing para gimnasio local con foco en conversión. Comunicación directa y múltiples CTAs para captar nuevos socios.</p>
+          <div class="mockup-card__footer">
+            <div class="mockup-card__pills">
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">Bootstrap</span>
+            </div>
+            <a href="https://leandrocarpio.github.io/el-caverna-gym-landing/" target="_blank" rel="noopener" class="mockup-card__link">
+              Ver live <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     OFERTA / PLANES
+══════════════════════════════════════ -->
+<section id="oferta" class="s-offer">
+  <div class="container">
+    <div class="s-offer__inner">
+
+      <div class="reveal">
+        <span class="s-label">Planes</span>
+        <h2 class="h2">Tu sitio web profesional, <em>sin vueltas</em></h2>
+        <p class="lead">Hablemos de tu proyecto y armamos algo perfecto para vos. Sin precios fijos porque cada negocio es único.</p>
+        <div class="incl-list" style="margin-top:28px;">
+          <div class="incl-item"><i class="bi bi-check-circle-fill"></i> Landing personalizada y 100% responsive</div>
+          <div class="incl-item"><i class="bi bi-check-circle-fill"></i> Dominio profesional incluido</div>
+          <div class="incl-item"><i class="bi bi-check-circle-fill"></i> Hosting con SSL incluido</div>
+          <div class="incl-item"><i class="bi bi-check-circle-fill"></i> Integración WhatsApp Business</div>
+          <div class="incl-item"><i class="bi bi-check-circle-fill"></i> Redes sociales conectadas</div>
+          <div class="incl-item"><i class="bi bi-check-circle-fill"></i> SEO técnico para Google</div>
+          <div class="incl-item"><i class="bi bi-check-circle-fill"></i> Optimización de velocidad</div>
+          <div class="incl-item"><i class="bi bi-check-circle-fill"></i> 30 días de soporte incluido</div>
+        </div>
+        <a href="https://wa.me/5492616123777?text=Hola%20Leandro%2C%20quiero%20cotizar%20mi%20sitio%20web." target="_blank" rel="noopener" class="btn btn--wa btn--lg" style="margin-top:28px;">
+          <i class="bi bi-whatsapp"></i> Cotizá tu proyecto
+        </a>
+      </div>
+
+      <div class="reveal d1">
+        <div class="pricing-grid">
+          <div class="p-tier">
+            <div class="p-tier__ico"><i class="bi bi-star"></i></div>
+            <h3 class="p-tier__name">Básico</h3>
+            <p class="p-tier__desc">Landing profesional simple. Ideal para emprendedores que necesitan presencia online rápida y efectiva.</p>
+            <span class="p-tier__tag">Para empezar</span>
+          </div>
+          <div class="p-tier featured">
+            <div class="p-tier__badge">Más elegido</div>
+            <div class="p-tier__ico"><i class="bi bi-stars"></i></div>
+            <h3 class="p-tier__name">Completo</h3>
+            <p class="p-tier__desc">Landing optimizada para conversión, con arquitectura estratégica para generar más consultas reales.</p>
+            <span class="p-tier__tag">Más elegido</span>
+          </div>
+          <div class="p-tier">
+            <div class="p-tier__ico"><i class="bi bi-gem"></i></div>
+            <h3 class="p-tier__name">Premium</h3>
+            <p class="p-tier__desc">Sitio multi-página personalizado para marcas que buscan escalar su presencia digital al siguiente nivel.</p>
+            <span class="p-tier__tag">Solución avanzada</span>
+          </div>
+        </div>
+        <p style="text-align:center;font-size:12px;color:var(--gray-400);margin-top:16px;">
+          Los precios se cotizan según tu proyecto. Sin sorpresas, sin letra chica.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CTA
+══════════════════════════════════════ -->
+<section class="s-cta">
+  <div class="container">
+    <div class="s-cta__inner reveal">
+      <span class="s-label s-label--light" style="justify-content:center;">¿Listo para empezar?</span>
+      <h2 class="s-cta__title">Tu negocio necesita una presencia <em>a la altura</em></h2>
+      <p class="s-cta__sub">Escribime hoy y en menos de 24 horas te cuento cómo podemos llevar tu marca al siguiente nivel. Sin compromiso.</p>
+      <div class="s-cta__btns">
+        <a href="https://wa.me/5492616123777?text=Hola%20Leandro%2C%20quiero%20empezar%20mi%20p%C3%A1gina%20web." target="_blank" rel="noopener" class="btn btn--gold btn--lg">
+          <i class="bi bi-whatsapp"></i> Quiero empezar mi web
+        </a>
+        <a href="contact.html" class="btn btn--ghost-light btn--lg">
+          <i class="bi bi-envelope"></i> Enviar un mensaje
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FAQ
+══════════════════════════════════════ -->
+<section id="faq" class="s-faq">
+  <div class="container">
+    <div class="s-faq__inner">
+
+      <div class="reveal">
+        <span class="s-label">Preguntas frecuentes</span>
+        <h2 class="h2">Todo lo que querés <em>saber</em> antes de empezar</h2>
+        <p class="lead">Si no encontrás tu respuesta acá, escribime y te respondo en menos de una hora.</p>
+        <a href="https://wa.me/5492616123777?text=Hola%20Leandro%2C%20tengo%20una%20consulta." target="_blank" rel="noopener" class="btn btn--ghost-dark" style="margin-top:24px;">
+          <i class="bi bi-whatsapp"></i> Hacerme una pregunta
+        </a>
+      </div>
+
+      <div class="reveal d1">
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>¿Cuánto tiempo tarda realmente?</span>
+            <span class="faq-item__ico"><i class="bi bi-plus-lg"></i></span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Entre 10 y 14 días. Si tenés el contenido listo desde el inicio, menos de 10 días. Si necesitamos ajustes en el camino, máximo 2 semanas. Lo importante es que salga perfecto.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>¿Incluís redacción de textos y contenido?</span>
+            <span class="faq-item__ico"><i class="bi bi-plus-lg"></i></span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Yo me encargo del diseño de la página, vos tenes que proporcionar el material para el contenido y el texto que te gustaría compartir.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>¿Qué pasa después de los 30 días de soporte?</span>
+            <span class="faq-item__ico"><i class="bi bi-plus-lg"></i></span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Tu landing sigue funcionando sin costos adicionales. El dominio y hosting incluidos son por 1 año. Si necesitás cambios mayores, podemos acordar una tarifa puntual.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>¿Puedo pedir cambios durante el desarrollo?</span>
+            <span class="faq-item__ico"><i class="bi bi-plus-lg"></i></span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Sí. Hay una ronda de revisión incluida. Los cambios menores dentro del período de soporte no tienen costo.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>¿Trabajás con clientes fuera de Mendoza?</span>
+            <span class="faq-item__ico"><i class="bi bi-plus-lg"></i></span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Sí, trabajo con clientes de toda América Latina. Todo por WhatsApp, email y videollamadas. Respuesta garantizada en menos de 24 horas.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>¿Me entregás el código fuente de mi página?</span>
+            <span class="faq-item__ico"><i class="bi bi-plus-lg"></i></span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Sí. El código es tuyo. Te entrego todo el proyecto funcionando en Hostinger, documentado y listo para que cualquier desarrollador pueda continuarlo en el futuro.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="navbar__logo">Diseño Web <span>LC</span></a>
+        <p class="footer__tagline">Landing pages premium para negocios que quieren crecer en serio. Especializado en salud, bienestar y servicios profesionales en Mendoza y toda América Latina.</p>
+        <div class="footer__social">
+          <a href="https://github.com/leandrocarpio" target="_blank" rel="noopener" class="footer__soc-btn" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/leandrocarpio" target="_blank" rel="noopener" class="footer__soc-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://wa.me/5492616123777" target="_blank" rel="noopener" class="footer__soc-btn" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="mailto:leo_gabriel_carpio@hotmail.com" class="footer__soc-btn" aria-label="Email"><i class="bi bi-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#problemas">¿Para quién?</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#oferta">Planes</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/5492616123777" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> +54 261 612-3777</a></li>
+          <li><a href="mailto:leo_gabriel_carpio@hotmail.com"><i class="bi bi-envelope"></i> Email</a></li>
+          <li><a href="https://github.com/leandrocarpio" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/leandrocarpio" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2025 Diseño Web LC · Todos los derechos reservados</p>
+      <p class="footer__made">Hecho en Mendoza, Argentina</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WA Float -->
+<div class="wa-float">
+  <span class="wa-float__tip">¿Hablamos?</span>
+  <a href="https://wa.me/5492616123777?text=Hola%20Leandro%2C%20vi%20tu%20p%C3%A1gina%20y%20quer%C3%ADa%20consultar." target="_blank" rel="noopener" class="wa-float__btn" aria-label="WhatsApp">
+    <span class="wa-float__pulse"></span>
+    <i class="bi bi-whatsapp"></i>
+  </a>
+</div>
+
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
